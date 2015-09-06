@@ -23,7 +23,7 @@
 // to-do  
 -> Tasks for the 2nd Iteration + assigned to team members.  
 -> Tasks are linked to detailed requirements.  
--> Issue-tracker in read-only mode.  
+DONE -> Issue-tracker in read-only mode.  
 
 
 https://courses.cs.ut.ee/2015/tvp/Main/First-iteration
