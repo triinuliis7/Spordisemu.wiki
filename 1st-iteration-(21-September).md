@@ -11,6 +11,7 @@ _**In bold** -> means its done_
 ### Project plan
 
 // to-do
+* Roles in project
 
 ### Collaboration Infrastructure - VCS
 
