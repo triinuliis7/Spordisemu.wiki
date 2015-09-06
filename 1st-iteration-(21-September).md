@@ -1,10 +1,24 @@
 ### Functional requirements
 
 // to-do  
-You have understood why the system will be built, and for whom it is useful. You have explained this in the Wiki.
-You understand what is going to be built and have broken the functionality down into functional requirements. After reading the requirements, I understand who will be the users of the application and what will the system do for these users.
 
 ### Non-functional requirements
+
+// to-do
+
+### Project plan
+
+// to-do
+
+### Collaboration Infrastructure - VCS
+
+// to-do
+
+### Collaboration Infrastructure - Wiki.
+
+// to-do
+
+### Collaboration Infrastructure - Issue Tracker
 
 // to-do
 
