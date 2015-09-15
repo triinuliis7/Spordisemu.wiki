@@ -72,6 +72,11 @@ Ingrid Kaasik
 Julia Kaas  
 * front-end (UI developing, functionality, UI design)  
 
+### Communication  
+
+For team communication we use Skype group chat. The customer asked us to communicate with her mostly through Facebook because she uses it the most. 
+
+
 ## Collaboration Infrastructure - VCS
 
 // to-do
