@@ -1,6 +1,6 @@
 _**In bold** -> means its done_
 
-### Functional requirements
+## Functional requirements
 
 1. User can make an account with Facebook or with username and password.
 2. User can connect their account with Facebook.
@@ -44,16 +44,35 @@ _**In bold** -> means its done_
 34. Admin can remove practices which are offending someone or otherwise inappropriate. (nice to have) 
 
 
-### Non-functional requirements
+## Non-functional requirements
 
 // to-do
 
-### Project plan
+## Project plan
 
-// to-do
-* Roles in project
+### Roles  
 
-### Collaboration Infrastructure - VCS
+Kelian Kaio  
+* wiki  
+* issue tracker  
+* front-end (UI developing)  
+
+Triinu Liis Kelder  
+* team leader  
+* scrum master  
+* front-end (functionality, UI developing)  
+* testing  
+
+Ingrid Kaasik  
+* back-end (database)  
+* front-end (UI developing)  
+* testing  
+* communicating with the client  
+
+Julia Kaas  
+* front-end (UI developing, functionality, UI design)  
+
+## Collaboration Infrastructure - VCS
 
 // to-do
 * **The repository is created with basic project structure**   
@@ -61,7 +80,7 @@ _**In bold** -> means its done_
 * Trace of links between tasks in issue tracker and code  ?  ask from mentor
 * **VCS in read-only mode**  
 
-### Collaboration Infrastructure - Wiki.
+## Collaboration Infrastructure - Wiki.
 
 // to-do  
 * **Requirements in the Wiki**  
@@ -69,7 +88,7 @@ _**In bold** -> means its done_
 * Links between detailed requirements and tasks in issue tracker  
 * **Wiki in read-only mode**  
 
-### Collaboration Infrastructure - Issue Tracker
+## Collaboration Infrastructure - Issue Tracker
 
 // to-do  
 * Tasks for the 2nd Iteration + assigned to team members.  
