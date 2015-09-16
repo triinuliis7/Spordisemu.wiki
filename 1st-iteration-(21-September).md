@@ -56,12 +56,14 @@ Kelian Kaio
 * wiki  
 * issue tracker  
 * front-end (UI developing)  
+* back-end  
 
 Triinu Liis Kelder  
 * team leader  
 * scrum master  
 * front-end (functionality, UI developing)  
 * testing  
+* back-end  
 
 Ingrid Kaasik  
 * back-end (database)  
@@ -71,6 +73,7 @@ Ingrid Kaasik
 
 Julia Kaas  
 * front-end (UI developing, functionality, UI design)  
+* back-end
 
 ### Communication  
 
