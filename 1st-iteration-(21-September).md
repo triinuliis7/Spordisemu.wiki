@@ -24,9 +24,11 @@ _**In bold** -> means its done_
 25. Practices can be searched by location, time, sports, level and gender. 
 27. When user clicks on sport she/he hasn’t done before, there will be a pop-up where the user has to choose skill level for this sport. 
 28. User can change app settings (notifications etc). 
-29. The app reminds user when it’s 1 hour until the practice so he/she wouldn’t forget to go. 
-30. User will get notification when someone else comments on his/her practice or on the practice she/he is going to or has commented on. 
-31. User gets notifications if somebody scheduled a practice in the same region and sport as the user. 
+
+### Notifications  
+1. The app reminds user when it’s 1 hour until the practice so he/she wouldn’t forget to go. 
+2. User will get notification when someone else comments on his/her practice or on the practice she/he is going to or has commented on. 
+3. User gets notifications if somebody scheduled a practice in the same region and sport as the user. 
 
 
 ### Nice to have  
