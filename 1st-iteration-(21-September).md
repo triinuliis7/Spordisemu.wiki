@@ -39,6 +39,9 @@ Julia Kaas
 
 For team communication we use Skype group chat. The customer asked us to communicate with her mostly through Facebook because she uses it the most. 
 
+### Work process  
+
+We will use Scrum method for our project. We will leave out daily scrum since we probably won’t have much to tell there. The sprint will last two weeks. After every iteration/sprint we demo the product to the customer and make changes. Before every sprint, we have a planning, where we put together what has to be done in this sprint. In the end of a sprint, we look back to the sprint, write down what went well and what poorly and try to correct these mistakes the next sprint.   
 
 ## Collaboration Infrastructure - VCS
 
