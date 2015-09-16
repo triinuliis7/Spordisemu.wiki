@@ -2,12 +2,9 @@ _**In bold** -> means its done_
 
 ## Functional requirements
 
-1. User can make an account with Facebook or with username and password.
-2. User can connect their account with Facebook.
+1. User can make an account with username and password.
 3. When user logs in to the app for the first time there will be text telling that we won’t share their information with third-party. 
-4. When user account is registered with their Facebook account, then user profile picture will be taken automatically from there.
 5. User can search other people and view their profile.
-6. When account is connected with Facebook, User can add people from it’s friendlist as friends.
 7. User can add (and remove) other users as friends.
 8. User can make a profile.
 9. User can add (and remove) a photo on their profile.
@@ -34,13 +31,19 @@ _**In bold** -> means its done_
 ### Nice to have  
 1. Paid sports grounds have a link to their page/app.  
 2. User can add more sports grounds on the map, admin checks and approves them.  
-3. User can share practice on Facebook. If another user doesn’t have the app, the link will redirect the another user to google play store on our app page.  
-4. User can invite or remove (ex. someone commented they can’t come but they haven’t removed themselves) other users from his/her practise.  
-5. User can see weather information about the location of practice.  
-6. Sports clubs can add their trainings and additional information (price!). (some easier form for multiple trainings)  
-7. User can report other users (stalking etc).  
-8. Admin can ban users who are acting/writing improperly or offending someone or otherwise being inappropriate.  
-9. Admin can remove practices which are offending someone or otherwise inappropriate.  
+3. User can invite or remove (ex. someone commented they can’t come but they haven’t removed themselves) other users from his/her practise.  
+4. User can see weather information about the location of practice.  
+5. Sports clubs can add their trainings and additional information (price!). (some easier form for multiple trainings)  
+6. User can report other users (stalking etc).  
+7. Admin can ban users who are acting/writing improperly or offending someone or otherwise being inappropriate.  
+8. Admin can remove practices which are offending someone or otherwise inappropriate.  
+
+### Facebook - nice to have
+1. User can make an account with Facebook.  
+2. User can connect their account with Facebook.  
+3. When user account is registered with their Facebook account, then user profile picture will be taken automatically from there.  
+4. When account is connected with Facebook, User can add people from it’s friendlist as friends.  
+5. User can share practice on Facebook. If another user doesn’t have the app, the link will redirect the another user to google play store on our app page.  
 
 ## Non-functional requirements
 
