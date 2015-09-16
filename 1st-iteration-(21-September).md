@@ -86,7 +86,7 @@ For team communication we use Skype group chat. The customer asked us to communi
 // to-do
 * **The repository is created with basic project structure**   
 * At least five commit/push from several project members  
-* Trace of links between tasks in issue tracker and code  ?  ask from mentor
+* Trace of links between tasks in issue tracker and code  
 * **VCS in read-only mode**  
 
 ## Collaboration Infrastructure - Wiki.
