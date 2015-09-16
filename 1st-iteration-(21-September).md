@@ -2,25 +2,29 @@ _**In bold** -> means its done_
 
 ## Functional requirements
 
+### User's account  
 1. User can make an account with username and password.
-3. When user logs in to the app for the first time there will be text telling that we won’t share their information with third-party. 
-5. User can search other people and view their profile.
-7. User can add (and remove) other users as friends.
-8. User can make a profile.
-9. User can add (and remove) a photo on their profile.
-10. User has their rating (stars from 1-5) on their profile.
-11. User can leave a rating (and a comment which is optional) to other user’s profile. 
-12. Only logged in users should be able to see scheduled practices. 
-13. After user has logged in, user can see selection of practices.
-14. User can schedule a practice. 
-15. User can add a location, date, time, level and how many people are needed for the practice (minimum/maximum people), preferred gender. 
-16. There are some sports grounds on the map already to pick for a practice.
-20. User can press “attend” (Liitu) button to join the practice. 
-22. User can leave comments below the scheduled practice to propose new meeting places or a different time. 
-24. User can see from a map where the practice takes place. 
-25. Practices can be searched by location, time, sports, level and gender. 
-27. When user clicks on sport she/he hasn’t done before, there will be a pop-up where the user has to choose skill level for this sport. 
-28. User can change app settings (notifications etc). 
+2. When user logs in to the app for the first time there will be text telling that we won’t share their information with third-party. 
+3. User can search other people and view their profile.
+4. User can add (and remove) other users as friends.
+5. User can see their friends list and remove friends from there.  
+6. User can make a profile.
+7. User can add (and remove) a photo on their profile.
+8. User has their rating (stars from 1-5) on their profile.
+9. User can leave a rating (and a comment which is optional) to other user’s profile. 
+10. User can change app settings (notifications etc).  
+
+### Practices
+1. Only logged in users should be able to see scheduled practices. 
+2. After user has logged in, user can see selection of practices.
+3. User can schedule a practice. 
+4. User can add a location, date, time, level and how many people are needed for the practice (minimum/maximum people), preferred gender. 
+5. There are some sports grounds on the map already to pick for a practice.
+6. User can press “attend” (Liitu) button to join the practice. 
+7. User can leave comments below the scheduled practice to propose new meeting places or a different time. 
+8. User can see from a map where the practice takes place. 
+9. Practices can be searched by location, time, sports, level and gender. 
+10. When user clicks on sport she/he hasn’t done before, there will be a pop-up where the user has to choose skill level for this sport.  
 
 ### Notifications  
 1. The app reminds user when it’s 1 hour until the practice so he/she wouldn’t forget to go. 
