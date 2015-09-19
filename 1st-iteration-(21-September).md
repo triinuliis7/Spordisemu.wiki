@@ -13,13 +13,13 @@ Link -> https://github.com/triinuliis7/Spordisemu/wiki/Functional-requirements
 ### Roles  
 
 Kelian Kaio  
-* wiki  
-* issue tracker  
+* wiki   
 * front-end (UI developing)  
 * back-end  
 
 Triinu Liis Kelder  
 * team leader  
+* issue tracker 
 * scrum master  
 * front-end (functionality, UI developing)  
 * testing  
