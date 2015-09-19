@@ -22,9 +22,8 @@ Kelian Kaio
 * back-end  
 
 Triinu Liis Kelder  
-* team leader  
+* team leader/scrum master
 * issue tracker 
-* scrum master  
 * front-end (functionality, UI developing)  
 * testing  
 * back-end  
