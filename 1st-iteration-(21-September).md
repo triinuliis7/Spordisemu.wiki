@@ -16,27 +16,12 @@ https://github.com/triinuliis7/Spordisemu/wiki/Functional-requirements
 
 ### Roles  
 
-Kelian Kaio  
-* wiki   
-* front-end (UI developing)  
-* back-end  
-
-Triinu Liis Kelder  
-* team leader/scrum master
-* issue tracker 
-* front-end (functionality, UI developing)  
-* testing  
-* back-end  
-
-Ingrid Kaasik  
-* back-end (database)  
-* front-end (UI developing)  
-* testing  
-* communicating with the client  
-
-Julia Kaas  
-* front-end (UI developing, functionality, UI design)  
-* back-end
+| Kelian Kaio          | Triinu Liis Kelder   | Ingrid Kaasik        | Julia Kaas           |
+|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
+| wiki | team leader/scrum master | back-end (database, developing) | front-end (UI design, functionality, UI developing) |
+| front-end (UI developing) | back-end | front-end (UI developing) | back-end |
+| back-end | front-end (functionality, UI developing) | testing | |
+| | testing | communicating with client | |
 
 ### Communication  
 
