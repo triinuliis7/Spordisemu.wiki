@@ -45,7 +45,7 @@ We will use Scrum method for our project. We will leave out daily scrum since we
 
 ### Scope
 
-Tasks that need to be done in order to complete the project are done. Tasks are not planned into iterations yet, because it has to be decided before every iteration (planning) as we use Scrum method. The estimation is also done before every iteration. Tasks for 2nd iterations are assigned and estimated. Tasks that are described in functional requirements are labeled. 
+Tasks that need to be done in order to complete the project are done. Tasks are not planned into iterations yet, because it has to be decided before every iteration (planning) as we use Scrum method. The estimation is also done before every iteration. Tasks for 2nd iterations are assigned and estimated with labels (0-4h etc). Tasks that are described in functional requirements are labeled. 
 
 ## Collaboration Infrastructure - VCS
 
