@@ -47,23 +47,23 @@ We will use Scrum method for our project. We will leave out daily scrum since we
 
 // to-do
 * **The repository is created with basic project structure**   
-* At least five commit/push from several project members  
-* Trace of links between tasks in issue tracker and code  
+* At least five commit/push from several project members **(Mannu, Julia)** 
+* Trace of links between tasks in issue tracker and code **(Julia - closes #4)** 
 * **VCS in read-only mode**  
 
 ## Collaboration Infrastructure - Wiki.
 
 // to-do  
 * **Requirements in the Wiki**  
-* At least two of the functional requirements are detailed in the selected format (use case, speficiation, wireframes, …)  
-* Links between detailed requirements and tasks in issue tracker  
+* At least two of the functional requirements are detailed in the selected format (use case, speficiation, wireframes, …) **(Julia)** 
+* Links between detailed requirements and tasks in issue tracker **(Julia)** 
 * **Wiki in read-only mode**  
 
 ## Collaboration Infrastructure - Issue Tracker
 
 // to-do  
-* Tasks for the 2nd Iteration + assigned to team members.  
-* Tasks are linked to detailed requirements.  
+* _**Tasks for the 2nd Iteration + assigned to team members.** (Depends on func req detailed)_  
+* _**Tasks are linked to detailed requirements.** (Depends on func req detailed)_  
 * **Issue-tracker in read-only mode.** 
 
 
