@@ -69,7 +69,7 @@ Tasks that need to be done in order to complete the project are done. Tasks are 
 ## Collaboration Infrastructure - Issue Tracker
 
 // to-do  
-* _**Tasks for the 2nd Iteration + assigned to team members.** (Depends on func req detailed)_  
+* **Tasks for the 2nd Iteration + assigned to team members.**
 * _**Tasks are linked to detailed requirements.** (Depends on func req detailed)_  
 * **Issue-tracker in read-only mode.** 
 
