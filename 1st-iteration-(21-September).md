@@ -70,7 +70,7 @@ Tasks that need to be done in order to complete the project are done. Tasks are 
 
 // to-do  
 * Tasks for the 2nd Iteration + assigned to team members.
-* _Tasks are linked to detailed requirements.** (Depends on func req detailed)_  
+* _Tasks are linked to detailed requirements. (Depends on func req detailed)_  
 * Issue-tracker in read-only mode.
 
 
