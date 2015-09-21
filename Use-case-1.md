@@ -14,4 +14,4 @@ The user wants to schedule a practice and invite people to take part in it. The 
 
 **Extensions - possible alternatives of the main success scenario:**
 
--
+None right now, we might create some during the development if necessary. 
