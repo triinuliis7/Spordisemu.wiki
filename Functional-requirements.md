@@ -4,7 +4,7 @@
 3. User can search other people and view their profile.
 4. User can add (and remove) other users as friends.
 5. User can see their friends list and remove friends from there.  
-6. User can make a profile.
+6. User can make a profile. - [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/Use-case-2)
 7. User can add (and remove) a photo on their profile.
 8. User has their rating (stars from 1-5) on their profile.
 9. User can leave a rating (and a comment which is optional) to other user’s profile. 
@@ -13,7 +13,7 @@
 ### Practices
 11. Only logged in users should be able to see scheduled practices. 
 12. After user has logged in, user can see selection of practices.
-13. User can schedule a practice. 
+13. User can schedule a practice. - [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/Use-case-1)
 14. User can add a location, date, time, level and how many people are needed for the practice (minimum/maximum people), preferred gender. 
 15. There are some sports grounds on the map already to pick for a practice.
 16. User can press “attend” (Liitu) button to join the practice. 
