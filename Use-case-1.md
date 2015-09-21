@@ -6,7 +6,7 @@ The person using the app has an account and wants to schedule a practice.
 
 **Primary actor:**
 
-User, app
+User, app, smartphone
 
 **Main success scenario:**
 
