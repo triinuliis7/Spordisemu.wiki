@@ -37,23 +37,20 @@ Tasks that need to be done in order to complete the project are done. Tasks are 
 
 ## Collaboration Infrastructure - VCS
 
-// to-do
 * The repository is created with basic project structure
-* At least five commit/push from several project members **(Mannu, Julia)** 
-* Trace of links between tasks in issue tracker and code **(Julia - closes #4)** 
+* At least five commit/push from several project members 
+* Trace of links between tasks in issue tracker and code 
 * VCS in read-only mode
 
 ## Collaboration Infrastructure - Wiki.
 
-// to-do  
 * Requirements in the Wiki
-* At least two of the functional requirements are detailed in the selected format (use case, speficiation, wireframes, …) **(Julia)** 
-* Links between detailed requirements and tasks in issue tracker **(Julia)** 
+* At least two of the functional requirements are detailed in the selected format (use case, speficiation, wireframes, …) 
+* Links between detailed requirements and tasks in issue tracker  
 * Wiki in read-only mode  
 
 ## Collaboration Infrastructure - Issue Tracker
-
-// to-do  
+  
 * Tasks for the 2nd Iteration + assigned to team members.
 * _Tasks are linked to detailed requirements. (Depends on func req detailed)_  
 * Issue-tracker in read-only mode.
