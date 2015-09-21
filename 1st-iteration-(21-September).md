@@ -42,16 +42,3 @@ Tasks that need to be done in order to complete the project are done. Tasks are 
 ## Collaboration Infrastructure - VCS
 
 At least five commits/push from several project members: https://github.com/triinuliis7/Spordisemu/commits/master  
-
-## Collaboration Infrastructure - Wiki.
-
-* Requirements in the Wiki
-* At least two of the functional requirements are detailed in the selected format (use case, speficiation, wireframes, …) 
-* Links between detailed requirements and tasks in issue tracker  
-* Wiki in read-only mode  
-
-## Collaboration Infrastructure - Issue Tracker
-  
-* Tasks for the 2nd Iteration + assigned to team members.
-* Tasks are linked to detailed requirements.
-* Issue-tracker in read-only mode.
