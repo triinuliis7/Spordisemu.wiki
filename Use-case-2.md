@@ -1,5 +1,7 @@
 #**User can make a profile.**
 
+Issue: https://github.com/triinuliis7/Spordisemu/issues/21  
+
 **Precondition:**
 
 The person using the app doesn't have an account, but he/she wants to start using the app and create his/her account to be able to schedule practices etc.
