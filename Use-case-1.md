@@ -1,5 +1,7 @@
 #**User can schedule a practice.**
 
+Issue: https://github.com/triinuliis7/Spordisemu/issues/28  
+
 **Precondition:**
 
 The person using the app has an account and wants to schedule a practice.
