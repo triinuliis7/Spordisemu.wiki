@@ -6,7 +6,7 @@ The person using the app doesn't have an account, but he/she wants to start usin
 
 **Primary actor:**
 
-User, app
+User, app, smartphone
 
 **Main success scenario:**
 
