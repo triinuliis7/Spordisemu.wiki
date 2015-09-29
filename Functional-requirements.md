@@ -17,7 +17,7 @@
 13. User can schedule a practice. - [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/Use-case-1)
 14. User can add a location, date, time, level and how many people are needed for the practice (minimum/maximum people), preferred gender. 
 15. There are some sports grounds on the map already to pick for a practice.
-16. User can press “attend” (Liitu) button to join the practice. 
+16. User can press “attend” (Liitu) button to join the practice and "cancel" (Tühista) button to cancel. 
 17. User can leave comments below the scheduled practice to propose new meeting places or a different time. 
 18. User can see from a map where the practice takes place. 
 19. Practices can be searched by location, time, sports, level and gender. 
