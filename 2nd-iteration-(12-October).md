@@ -5,5 +5,8 @@
 4. FR "Practices" - deleted two requirements ("User can leave comments below the scheduled practice to propose new meeting places or a different time." and "User can see from a map where the practice takes place.")  
 5. FR "Practices" nr 7 - changed the sentence. ([link](https://github.com/triinuliis7/Spordisemu/wiki/Functional-requirements#practices))
 
+## Staging environment
+We are going to test our application in Android Studio's emulator or in our phones. After every sprint, we are going to send an apk file to customer so they can see it on Bluestacks emulator. 
+
 
 
