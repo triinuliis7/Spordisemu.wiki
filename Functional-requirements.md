@@ -18,7 +18,7 @@
 14. User can add a location, date, time, level and how many people are needed for the practice (minimum/maximum people), preferred gender. 
 15. There are some sports grounds on the map already to pick for a practice.
 16. User can press “attend” (Liitu) button to join the practice and "cancel" (Tühista) button to cancel.  
-19. Practices can be searched by location, time, sports, level and gender. 
+19. User can search practices by location, time, sports, level and gender.
 20. When user clicks on sport she/he hasn’t done before, there will be a pop-up where the user has to choose skill level for this sport.  
 
 ### Notifications  
