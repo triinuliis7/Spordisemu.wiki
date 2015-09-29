@@ -1,4 +1,9 @@
 ## Modifications  
 1. Updated README.md file -> added project description.  
-2. FR "User's account" 3 - split it into two requirements (3. User can search other people and 4. User can view other person's profile) ([link](https://github.com/triinuliis7/Spordisemu/wiki/Functional-requirements#users-account))  
-3. FR "Practices" 6 - Added option to cancel practice ([link](https://github.com/triinuliis7/Spordisemu/wiki/Functional-requirements#practices))
+2. FR "User's account" nr 3 & 4 - split nr 3 into two requirements ("3. User can search other people." and "4. User can view other person's profile") ([link](https://github.com/triinuliis7/Spordisemu/wiki/Functional-requirements#users-account))  
+3. FR "Practices" nr 6 - Added option to cancel practice ([link](https://github.com/triinuliis7/Spordisemu/wiki/Functional-requirements#practices))  
+4. FR "Practices" - deleted two requirements ("User can leave comments below the scheduled practice to propose new meeting places or a different time." and "User can see from a map where the practice takes place.")  
+5. FR "Practices" nr 7 - changed the sentence. ([link](https://github.com/triinuliis7/Spordisemu/wiki/Functional-requirements#practices))
+
+
+
