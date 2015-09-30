@@ -1,18 +1,27 @@
-#**User can schedule a practice.**
+##**User can schedule a practice.**
 
 Issue: https://github.com/triinuliis7/Spordisemu/issues/28  
 
 **Precondition:**
 
-The person using the app has an account and wants to schedule a practice.
+The person using the app has an account, has successfully signed in, is on "Main view" and wants to schedule a practice.  
 
 **Primary actor:**
 
-User, app, smartphone
+User  
 
 **Main success scenario:**
 
-The user wants to schedule a practice and invite people to take part in it. The user opens the app and logs in to the account. The user presses "Add new practice" button and fills out a form with needed information. The user presses "Add" button.
+The user presses "Add new practice" button and fills out a form with needed information:  
+* sport  
+* level  
+* date  
+* time  
+* location  
+* min and max people needed for the practice  
+* preferred gender (females/males/both)  
+
+The user presses "Add" button.
 
 **Extensions - possible alternatives of the main success scenario:**
 
