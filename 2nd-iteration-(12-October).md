@@ -6,7 +6,7 @@
 5. FR "Practices" nr 7 - changed the sentence. ([link](https://github.com/triinuliis7/Spordisemu/wiki/Functional-requirements#practices))
 
 ## Staging environment
-We are going to test our application in Android Studio's emulator or in our phones. After every sprint, we are going to send an apk file to customer so they can see it on Bluestacks emulator. <<< to-do
+We are going to test our application in Android Studio's emulator or in our phones. After every sprint, we are going to send an apk file to customer so they can see it on [AndY](http://www.andyroid.net/) emulator.
 
 
 
