@@ -17,12 +17,12 @@ The user presses "Add new practice" button and fills out a form with needed info
 * level  
 * date  
 * time  
-* location  
+* location - user can choose from the known sports grounds or type the address by themselves
 * min and max people needed for the practice  
-* preferred gender (females/males/both)  
+* preferred gender (females/males/both) (by default it is both)
 
 The user presses "Add" button.
 
-**Extensions - possible alternatives of the main success scenario:**
-
-None right now, we might create some during the development if necessary. 
+###**Extensions - possible alternatives of the main success scenario:**
+**Needed information missing** 
+User doesn't fill in all the information and presses "Add" button. The app shows a warning that user hasn't filled in all the information and makes the empty boxes red. User fills in the missing information and presses "Add" button.
