@@ -24,5 +24,5 @@ The user presses "Add new practice" button and fills out a form with needed info
 The user presses "Add" button.
 
 ###**Extensions - possible alternatives of the main success scenario:**
-**Needed information missing** 
+**Needed information missing**  
 User doesn't fill in all the information and presses "Add" button. The app shows a warning that user hasn't filled in all the information and makes the empty boxes red. User fills in the missing information and presses "Add" button.
