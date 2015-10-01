@@ -14,7 +14,7 @@ User
 
 The user presses "Add new practice" button and fills out a form with needed information:  
 * sport  
-* level (novice, easy, medium, hard, challenging)  
+* level (novice, easy, medium, hard, expert)  
 * date  
 * time  
 * location - user can choose from the known sports grounds or type the address by themselves
