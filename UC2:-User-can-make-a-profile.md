@@ -24,7 +24,7 @@ The user presses "Register" button.
 
 ###**Extensions - possible alternatives of the main success scenario:**
 
-**Needed information missing*
+**Needed information missing**  
 User doesn't fill in all the information and presses "Register" button. The app shows a warning that user hasn't filled in all the information and makes the empty boxes red. User fills in the missing information and presses "Register" button.
 
 **Facebook**  
