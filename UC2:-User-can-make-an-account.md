@@ -16,7 +16,7 @@ User
 The user opens the app and presses the "Register" button. The user fills the form with needed information:  
 * name  
 * gender  
-* age (optional)  
+* date of birth (optional)  
 * e-mail  
 * password  
 * password again  
