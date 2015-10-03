@@ -1,5 +1,6 @@
 #**User can make an account.**
 
+Functional requirements: Practices 3 & 4 & 5 & 6
 Issue: https://github.com/triinuliis7/Spordisemu/issues/21  
 
 **Precondition:**
