@@ -7,7 +7,7 @@
 6. Updated [Use Case 1](https://github.com/triinuliis7/Spordisemu/wiki/UC1:-User-can-schedule-a-practice) and [Use Case 2](https://github.com/triinuliis7/Spordisemu/wiki/UC2:-User-can-make-an-account)
 
 ## Staging environment
-We are going to test our application in Android Studio's emulator or in our phones. After every sprint, we are going to send an apk file to customer so they can see it on [AndY](http://www.andyroid.net/) emulator.
+We are going to test our application in Android Studio's emulator or in our phones. After every sprint, we are going to send an apk file to customer so they can see it on [Bluestacks](http://www.bluestacks.com/) emulator.
 
 
 
