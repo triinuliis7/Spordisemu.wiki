@@ -1,6 +1,6 @@
 ##**User can schedule a practice.**
 
-Functional requirements: User's account 1  
+Functional requirements: Practices 3,4,5,6 
 Issue: https://github.com/triinuliis7/Spordisemu/issues/28  
 
 **Precondition:**
