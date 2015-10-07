@@ -1,6 +1,6 @@
 ##**User can make a profile**  
   
-Functional requirements: Users account 7
+Functional requirements: Users account 7  
 Issue: https://github.com/triinuliis7/Spordisemu/issues/56
 
 **Precondition:**
