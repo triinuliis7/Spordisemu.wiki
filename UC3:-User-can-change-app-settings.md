@@ -1,6 +1,6 @@
 ##**User can change app settings**
 
-Functional requirements:  User's account 11, Notifications 1,2,3
+Functional requirements:  User's account 11, Notifications 1,2,3  
 Issue:  
   
 **Precondition:**
