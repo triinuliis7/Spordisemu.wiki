@@ -13,6 +13,6 @@ User
   
 **Main success scenario:**
   
-The user presses gear ring icon. Settings view opens. 
+The user presses gear ring icon. Settings view 
 
 ###**Extensions - possible alternatives of the main success scenario:**
