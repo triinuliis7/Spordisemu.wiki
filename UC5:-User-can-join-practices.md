@@ -1,0 +1,23 @@
+##**User can join practices**
+
+Functional requirements: Practices 3,4,5  
+Issue:   
+
+**Precondition:**
+
+The person using the app has an account, has successfully signed in, is on "Main view", has added sports to profile and wants to join a practice.  
+
+**Primary actor:**
+
+User  
+
+**Main success scenario:**  
+
+User looks on "Main view" for a practice user would like to participate. There are the practices by information user provided while making profile (location, sports, level, gender). User clicks on one practice. User clicks on a Button "attend". "Attend" button changes into "Cancel" Button and user has joined the practice. 
+
+###**Extensions - possible alternatives of the main success scenario:**
+**User has clicked on practice but doesn't want to join**  
+User clicks back and gets to the "Main view" and can look for another practice. 
+
+**User loses connection** 
+When user is back on app they can look up for practices again from "Main view". 
