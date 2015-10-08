@@ -38,7 +38,7 @@ User clicks on "Settings".
 
 * Terms of Service
 
-After changing any settings, user clicks on a button "Apply" and text will come up "Settings are changed." and app will go to the previous view. 
+After changing any settings (profile, password or notifications), user clicks on a button "Apply" and text will come up "Settings are changed." and app will go to the previous view. 
 
 ###**Extensions - possible alternatives of the main success scenario:**
 
