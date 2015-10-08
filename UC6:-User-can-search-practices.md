@@ -1,6 +1,6 @@
 ##**User can search practices**
 
-Functional requirements: Practices 1,5  
+Functional requirements: Practices 6,7  
 Issue:   
 
 **Precondition:**
