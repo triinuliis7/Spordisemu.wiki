@@ -22,5 +22,5 @@ Look Use Case 6. https://github.com/triinuliis7/Spordisemu/wiki/UC6:-User-can-se
 **User has clicked on practice but doesn't want to join**  
 User clicks back and gets to the "Main view" and can look for another practice. 
 
-**User loses connection** 
+**User loses connection**  
 When user is back on app they can look up for practices again from "Main view". 
