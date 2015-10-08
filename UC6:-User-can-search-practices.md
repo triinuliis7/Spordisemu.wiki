@@ -1,4 +1,4 @@
-##**User can join practices**
+##**User can search practices**
 
 Functional requirements: Practices 1,5  
 Issue:   
