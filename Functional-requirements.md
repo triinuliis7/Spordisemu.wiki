@@ -1,13 +1,13 @@
 ### User's account  
 1. User can make an account with username and password. - [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC2:-User-can-make-an-account)  
 2. When user logs in to the app for the first time there will be text telling that we won’t share their information with third-party. 
-3. User can search other people.
-4. User can view other person's profile. 
-4. User can add (and remove) other users as friends.
+3. User can search other people.[Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC7:-User-can-view-other-person's-profile.) 
+4. User can view other person's profile. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC7:-User-can-view-other-person's-profile.) 
+4. User can add (and remove) other users as friends.[Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC7:-User-can-view-other-person's-profile.) 
 5. User can see their friends list and remove friends from there.  
 6. User can make a profile.  [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC4:-User-can-make-a-profile) 
 7. User can add (and remove) a photo on their profile. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC3:-User-can-change-app-settings) 
-8. User has their rating (stars from 1-5) on their profile.
+8. User has their rating (stars from 1-5) on their profile. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC7:-User-can-view-other-person's-profile.) 
 9. User can leave a rating (and a comment which is optional) to other user’s profile. 
 10. User can change app settings (notifications etc).  [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC3:-User-can-change-app-settings)  
 
