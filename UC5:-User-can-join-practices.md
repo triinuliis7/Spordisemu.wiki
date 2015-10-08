@@ -17,7 +17,7 @@ User looks on "Main view" for a practice user would like to participate. There a
 
 ###**Extensions - possible alternatives of the main success scenario:**
 **User doesn't find suitable practice**  
-Look Use Case 6. 
+Look Use Case 6. https://github.com/triinuliis7/Spordisemu/wiki/UC6:-User-can-search-practices
 
 **User has clicked on practice but doesn't want to join**  
 User clicks back and gets to the "Main view" and can look for another practice. 
