@@ -1,6 +1,6 @@
 ##**User can view other person's profile**
 
-Functional requirements: User's account 4,   
+Functional requirements: User's account 3,4,5,   
 Issue:   
 
 **Precondition:**
@@ -21,7 +21,7 @@ Profile
 Settings
 Log out
 
-User clicks on "Search" and inserts another person's name in the search box and clicks "Search". The person's profile comes up and the user can see user information with their name, gender, sports, ratings(stars from 1-5), comments. There is also a button to add person to a friend list. 
+User clicks on "Search" and inserts another person's name in the search box and clicks "Search". The person's profile comes up and the user can see user information with their name, gender, sports, ratings(stars from 1-5), comments. There is also a button to add person to a friend list. If the person is already a friend, the user can remove the person from friend list. 
 
 ###**Extensions - possible alternatives of the main success scenario:**  
 **Person is not a user**  
