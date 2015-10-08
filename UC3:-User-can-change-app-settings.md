@@ -24,7 +24,7 @@ The user presses icon with three vertical lines on the left upper side. Side vie
 User clicks on "Settings". 
 
 * Edit Profile - opens another view
-  * Photo
+  * Photo 
   * Location
   * Max Distance from Location
   * Sports & Levels
