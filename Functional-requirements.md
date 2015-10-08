@@ -9,7 +9,7 @@
 7. User can add (and remove) a photo on their profile.
 8. User has their rating (stars from 1-5) on their profile.
 9. User can leave a rating (and a comment which is optional) to other user’s profile. 
-10. User can change app settings (notifications etc).  
+10. User can change app settings (notifications etc).  [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC3:-User-can-change-app-settings)  
 
 ### Practices
 11. User can see selection of practices after user has logged in.  
@@ -21,9 +21,9 @@
 17. When user clicks on sport she/he hasn’t done before, there will be a pop-up where the user has to choose skill level for this sport.  
 
 ### Notifications  
-18. The app reminds user when it’s 1 hour until the practice so he/she wouldn’t forget to go. 
-19. User will get notification when someone else comments on his/her practice or on the practice she/he is going to or has commented on. 
-20. User gets notifications if somebody scheduled a practice in the same region and sport as the user. 
+18. The app reminds user when it’s 1 hour until the practice so he/she wouldn’t forget to go. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC3:-User-can-change-app-settings) 
+19. User will get notification when someone else comments on his/her practice or on the practice she/he is going to or has commented on. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC3:-User-can-change-app-settings) 
+20. User gets notifications if somebody scheduled a practice in the same region and sport as the user. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC3:-User-can-change-app-settings) 
 
 
 ### Nice to have  
