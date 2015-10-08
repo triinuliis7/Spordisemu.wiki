@@ -32,11 +32,11 @@ After changing the settings, user clicks on a button "Apply" and text will come 
 
 ###**Extensions - possible alternatives of the main success scenario:**
 
-**User didn't make any changes**
+**User didn't make any changes**  
 If user hasn't made any changes, it's only possible to click on button "Exit". After that user will be taken to their Profile
 
-**User doesn't want to change anything** 
+**User doesn't want to change anything**  
 If user changed something, the button "Cancel" is also available to click to cancel all changes. After clicking "Cancel" user will be taken to their profile. 
 
-**User loses connection** 
+**User loses connection**  
 The settings will remain the same and when user activates app again, it will show "Main view". 
