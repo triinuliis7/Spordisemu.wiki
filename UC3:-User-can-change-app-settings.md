@@ -23,7 +23,7 @@ The user presses icon with three vertical spots. Settings view opens. Settings m
    * Comments Notifications - can turn on/off (default is "on")
    * Scheduled Practice in Location - can turn on/off (default is "on")
 
-After changing the settings, user clicks on a button "Muuda"(Apply) and text will come up "Settings are changed. "
+After changing the settings, user clicks on a button "Apply" and text will come up "Settings are changed. "
 
 ###**Extensions - possible alternatives of the main success scenario:**
 
