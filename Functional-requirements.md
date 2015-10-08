@@ -17,8 +17,8 @@
 13. User can add a location, date, time, level and how many people are needed for the practice (minimum/maximum people), preferred gender. - [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC1:-User-can-schedule-a-practice)
 14. There are some sports grounds on the map already to pick for a practice. - [Detailed] (https://github.com/triinuliis7/Spordisemu/wiki/UC1:-User-can-schedule-a-practice)
 15. User can press “attend” (Liitu) button to join the practice and "cancel" (Tühista) button to cancel. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC5:-User-can-join-practices)
-16. User can search practices by location, time, sports, level and gender.
-17. When user clicks on sport she/he hasn’t done before, there will be a pop-up where the user has to choose skill level for this sport.  
+16. User can search practices by location, time, sports, level and gender. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC6:-User-can-search-practices)
+17. When user clicks on sport she/he hasn’t done before, there will be a pop-up where the user has to choose skill level for this sport.  [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC6:-User-can-search-practices)
 
 ### Notifications  
 18. The app reminds user when it’s 1 hour until the practice so he/she wouldn’t forget to go. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC3:-User-can-change-app-settings) 
