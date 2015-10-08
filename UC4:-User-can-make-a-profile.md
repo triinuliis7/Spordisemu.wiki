@@ -13,7 +13,7 @@ User
 
 **Main success scenario:**
 
-After finishing registration by clicking "Registreeru" button, new view opens. On the view user has a default picture (man/woman silhouette). Under the picture user clicks on button "Add New Picture". User selects picture from their device and uploads it. User clicks next and new view opens.  
+After finishing registration by clicking "Register" button, new view opens. On the view user has a default picture (man/woman silhouette). Under the picture user clicks on button "Add New Picture". User selects picture from their device and uploads it. User clicks next and new view opens.  
 User chooses their main location and the limit how far practices can take place to get a notification. User clicks next and new view opens.  
 User chooses the sports from list and their level(novice, easy, medium, hard, expert) on each sport. When finished, user clicks next. 
 
