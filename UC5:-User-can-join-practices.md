@@ -1,6 +1,6 @@
 ##**User can join practices**
 
-Functional requirements: Practices 3,4,5  
+Functional requirements: Practices 1,5  
 Issue:   
 
 **Precondition:**
