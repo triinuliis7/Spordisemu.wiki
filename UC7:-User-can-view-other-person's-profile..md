@@ -1,6 +1,6 @@
 ##**User can view other person's profile**
 
-Functional requirements: User's account 3,4,5,8   
+Functional requirements: User's account 3,4,5,9   
 Issue:   
 
 **Precondition:**
