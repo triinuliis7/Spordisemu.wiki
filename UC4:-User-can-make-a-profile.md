@@ -24,5 +24,5 @@ User chooses the sports from list and their level(novice, easy, medium, hard, ex
 **User wants to skip a step when making a profile**  
 User clicks "Skip" on the view they want to skip, except choosing sports from the list (at least one sport is compulsory).  
 
-**User loses connection or addicently exits/closes the app**  
+**User loses connection or accidently exits/closes the app**  
 User logs in again and app directs them to the last view they were on, before losing connection/closing the app. All previously inserted information on this view is lost and has to be added again.  
