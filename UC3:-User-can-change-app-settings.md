@@ -16,12 +16,17 @@ User
 The user presses icon with three vertical spots. Settings view opens. Settings menu is built up like this: 
 
 * Account
-   * Profile Settings
    * Change Password
+   * Photo
+   * Location 
+   * Kaugus Treeningkohast (english?)
 * Notifications
-   * Time until the Practice
+   * Time until the Practice - can choose different times (by default 1 hour)
    * Comments Notifications - can turn on/off (default is "on")
    * Scheduled Practice in Location - can turn on/off (default is "on")
+
+
+Change Password opens a new view where user has to insert "Old Password", "New Password" and "Confirm new Password". Last is to avoid typos. 
 
 After changing the settings, user clicks on a button "Apply" and text will come up "Settings are changed. "
 
