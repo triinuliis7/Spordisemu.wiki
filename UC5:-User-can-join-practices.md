@@ -16,7 +16,7 @@ User
 User looks on "Main view" for a practice user would like to participate. There are the practices by information user provided while making profile (location, sports, level, gender). User clicks on one practice. User clicks on a Button "attend". "Attend" button changes into "Cancel" Button and user has joined the practice. 
 
 ###**Extensions - possible alternatives of the main success scenario:**
-**User doesn't find suitable practice**
+**User doesn't find suitable practice**  
 Look Use Case 6. 
 
 **User has clicked on practice but doesn't want to join**  
