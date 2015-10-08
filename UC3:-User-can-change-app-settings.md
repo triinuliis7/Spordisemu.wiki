@@ -23,8 +23,8 @@ The user presses icon with three vertical lines on the left upper side. Side vie
 
 User clicks on "Settings". 
 
-* Edit Profile - opens another view
-  * Photo 
+* Edit Profile - opens another view  
+  * Photo - user can upload a new photo. User can remove the photo and app replaces it with a default picture (man/woman silhouette)  
   * Location
   * Max Distance from Location
   * Sports & Levels
@@ -38,7 +38,7 @@ User clicks on "Settings".
 
 * Terms of Service
 
-After changing the settings, user clicks on a button "Apply" and text will come up "Settings are changed. " and will go to the previous view. 
+After changing any settings, user clicks on a button "Apply" and text will come up "Settings are changed." and app will go to the previous view. 
 
 ###**Extensions - possible alternatives of the main success scenario:**
 
