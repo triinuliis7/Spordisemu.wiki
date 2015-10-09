@@ -19,7 +19,7 @@ The user opens the app and presses the "Register" button. The user fills the for
 * sünniaeg (date of birth) (optional)  
 * e-mail  
 * parool (password)  
-* parool uuesit (password again)  
+* parool uuesti (password again)  
 
 The user presses "Registreeru" (sign up) button.
 
