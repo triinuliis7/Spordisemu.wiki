@@ -18,6 +18,7 @@ The user presses icon with three vertical lines on the left upper side. Side vie
 * Pealeht (home)  
 * Otsing (search)  
 * Profiil (profile)  
+* Sõbrad (friends) 
 * Seaded (settings)  
 * Logi välja (log out) 
 
