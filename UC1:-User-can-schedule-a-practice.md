@@ -5,7 +5,7 @@ Issue: https://github.com/triinuliis7/Spordisemu/issues/28
 
 **Precondition:**
 
-The person using the app has an account, has successfully signed in, is on "Main view" and wants to schedule a practice.  
+The person using the app has an account, has successfully signed in, is on "Pealeht" (home) and wants to schedule a practice.  
 
 **Primary actor:**
 
@@ -13,23 +13,23 @@ User
 
 **Main success scenario:**
 
-The user presses "Add new practice" button and fills out a form with needed information:  
+The user presses "Lisa uus treening" (add new practice) button and fills out a form with needed information:  
 * sport  
-* level (novice, easy, medium, hard, expert)  
-* date  
-* time  
-* location - user can choose from the known sports grounds or type the address by themselves
+* level (algaja (novice), kerge (easy), keskmine (medium), raske (hard), ekspert (expert))  
+* kuupäev (date)  
+* kellaaeg (time)  
+* asukoht (location) - user can choose from the known sports grounds or type the address by themselves
 * min and max people needed for the practice  
-* preferred gender (females/males/both) (by default it is both)
+* eelistatud sugu (preferred gender) (naised (females)/mehed (males)/mõlemad (both)) (by default it is both)
 
-The user presses "Add" button.
+The user presses "Lisa" (add) button.
 
 ###**Extensions - possible alternatives of the main success scenario:**
 **Needed information missing**  
-User doesn't fill in all the information and presses "Add" button. The app shows a warning that user hasn't filled in all the information and makes the empty boxes red. User fills in the missing information and presses "Add" button.
+User doesn't fill in all the information and presses "Lisa" (add) button. The app shows a warning that user hasn't filled in all the information and makes the empty boxes red. User fills in the missing information and presses "Lisa" (add) button.
 
 **Cancel scheduling practice**  
-User fills in the information and then decides to cancel scheduling the practice. User presses "Cancel" button or back button on the device and app asks: "Are you sure you want to cancel the practice?" User presses "Yes".
+User fills in the information and then decides to cancel scheduling the practice. User presses "Loobu" (cancel) button or back button on the device and app asks: "Oled kindel, et soovid loobuda?" (Are you sure you want to cancel the practice?). User presses "Jah" (yes), app goes back to "Pealeht" (home)
 
 **Accidently cancelling practice**  
-User fills in the information, but then accidently presses "Cancel" button or back button on the device and the app asks: "Are you sure you want to cancel the practice?" User presses "No" and then fills in the rest of the information and presses "Add"
+User fills in the information, but then accidentally presses "Loobu" (cancel) (button or back button on the device) and the app asks: "Oled kindel, et soovid loobuda?" (Are you sure you want to cancel the practice?). User presses "Ei" (no) and then fills in the rest of the information and presses "Lisa" (add)
