@@ -36,7 +36,7 @@ User clicks on "Seaded" (settings).
    * Teavita kui minu asukohas on uus treening (new practice notification in my location) - can turn on/off (default is "on")
       * Kaugus minu asukohast (distance from my location) - can choose number of km's (default is 50km)
 
-* Terms of Service
+* Kasutustingimused (terms of service)
 
 After changing any settings (profile, password or notifications), user clicks on a button "Kinnita" (apply) and text will come up "Seaded on muudetud" (setting are changed) and app will go to the previous view. 
 
