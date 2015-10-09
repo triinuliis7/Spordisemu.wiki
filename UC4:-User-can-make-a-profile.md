@@ -15,7 +15,7 @@ User
 
 After finishing registration by clicking "Registreeru" (sign up) button, new view opens. On the view user has a default picture (man/woman silhouette). Under the picture user clicks on button "Lisa pilt" (add new picture). User selects picture from their device and uploads it. User clicks next and new view opens.  
 
-User can put his/her address or find it by GPS and then apply the location. 
+User can put his/her address or find it by GPS and then apply the location. This will not be shown on their profile later.
 
 User chooses the sports from list and their level (algaja (novice), kerge (easy), keskmine (medium), raske (hard), ekspert (expert)) on each sport. User must add at least one sport. When finished, user clicks "Edasi" (next). 
 
