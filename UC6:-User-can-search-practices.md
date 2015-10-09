@@ -15,11 +15,11 @@ User
 
 The user presses icon with three vertical lines on the left upper side. Side view opens. Side menu is built up like this:
 
-Pealeht (home)  
-Otsing (search)  
-Profiil (profile)  
-Seaded (settings)  
-Logi välja (log out)  
+* Pealeht (home)  
+* Otsing (search)  
+* Profiil (profile)  
+* Seaded (settings)  
+* Logi välja (log out) 
 
 User clicks on "Otsing" (search). New view with search opens. User can filter all practices by location, time, sports, level and gender. User sees all search results. User clicks on suitable practice. 
 
