@@ -26,7 +26,7 @@ User clicks on "Seaded" (settings).
 
 * Muuda profiili (edit profile) - opens another view  
   * Pilt (photo) - user can upload a new photo. User can remove the photo and app replaces it with a default picture (man/woman silhouette) 
-  * Asukoht (location) - user can put his/her address or find it by GPS and then apply the location
+  * Asukoht (location) - user can put his/her address or find it by GPS and then apply the location. This is not shown on the user's profile.
   * Spordialad ja tasemed (sports and levels)
 
 * Vaheta parooli (change password) - opens another view with fields "Vana parool" (old password), "Uus parool" (new password) and "Uus parool uuesti" (new password again).
