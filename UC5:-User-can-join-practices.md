@@ -25,5 +25,5 @@ User clicks back and gets to the "Main view" and can look for another practice.
 **User loses connection**  
 When user is back on app they can look up for practices again from "Main view". 
 
-**User wants to comment practice**
+**User wants to comment practice**  
 User clicks on "Lisa kommentaar" button. An edit text view appears where user can write his/her comment. User clicks on "Lisa kommentaar" button again to send a comment.
