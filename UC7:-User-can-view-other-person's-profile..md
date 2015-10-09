@@ -5,7 +5,7 @@ Issue:
 
 **Precondition:**
 
-The person using the app has an account, has successfully signed in, is on "Pealeht" (main view) and wants to view other person's profile.  
+The person using the app has an account, has successfully signed in, is on "Pealeht" (home) and wants to view other person's profile.  
 
 **Primary actor:**
 
@@ -31,7 +31,7 @@ Search will tell that such person is not using the app and user should try again
 The user goes to the practice where they went together and looks up the attenders list. User clicks on the person they want to add and gets to their profile. 
 
 **User loses connection**  
-When user activates app again, it will show "Pealeht" (main view). 
+When user activates app again, it will show "Pealeht" (home). 
 
 **User wants to leave a rating to the other user**  
 User clicks on "Jäta tagasiside" button. Appears a view with 5 stars and a edit text box. User clicks on one of the stars to leave a raiting. User can also leave a comment (optional). User clicks on "Jäta tagasiside" button again to leave a raiting.
