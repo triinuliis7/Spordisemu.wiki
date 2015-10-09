@@ -24,8 +24,7 @@ The user presses icon with three vertical lines on the left upper side. Side vie
 User clicks on "Seaded" (settings). 
 
 * Muuda profiili (edit profile) - opens another view  
-  * Pilt (photo) - user can upload a new photo. User can remove the photo and app replaces it with a default picture (man/woman silhouette)  
-  * Asukoht (location)
+  * Pilt (photo) - user can upload a new photo. User can remove the photo and app replaces it with a default picture (man/woman silhouette) 
   * Spordialad ja tasemed (sports and levels)
 
 * Vaheta parooli (change password) - opens another view with fields "Vana parool" (old password), "Uus parool" (new password) and "Uus parool uuesti" (new password again).
