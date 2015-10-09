@@ -5,7 +5,7 @@ Issue:
 
 **Precondition:**
 
-The person using the app has an account, has successfully signed in, is on "Main view", has added sports to profile and wants to search for a practice. 
+The person using the app has an account, has successfully signed in, is on "Pealeht" (home), has added sports to profile and wants to search for a practice. 
 
 **Primary actor:**
 
@@ -15,17 +15,17 @@ User
 
 The user presses icon with three vertical lines on the left upper side. Side view opens. Side menu is built up like this:
 
-Home  
-Search  
-Profile  
-Settings  
-Log out  
+Pealeht (home)  
+Otsing (search)  
+Profiil (profile)  
+Seaded (settings)  
+Logi välja (log out)  
 
-User clicks on "Search". New view with search opens. User can filter all practices by location, time, sports, level and gender. User sees all search results. User clicks on suitable practice. 
+User clicks on "Otsing" (search). New view with search opens. User can filter all practices by location, time, sports, level and gender. User sees all search results. User clicks on suitable practice. 
 
 ###**Extensions - possible alternatives of the main success scenario:**
 **User hasn't added this sport to their profile**  
-User has clicked on a practice which is not on their profile. A pop up view comes up which asks to choose a level in this sport. User chooses their level and presses "continue". New sport has been added to user's profile and user can join the practice. 
+User has clicked on a practice which is not on their profile. A pop up view comes up which asks to choose a level in this sport. User chooses their level and presses "Edasi" (continue) button. New sport has been added to user's profile and user can join the practice. 
 
 **User loses connection**  
-When user is back on app they are on "Main view" and have to follow main success scenario
+When user is back on app they are on "Pealeht" (home) and have to follow main success scenario.
