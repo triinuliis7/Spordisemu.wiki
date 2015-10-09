@@ -13,7 +13,7 @@ User
 
 **Main success scenario:**  
 
-User looks on "Pealeht" (home) for a practice user would like to participate. There are the practices by information user provided while making profile (location, sports, level, gender). User clicks on one practice. User clicks on a Button "attend". "Attend" button changes into "Cancel" Button and user has joined the practice. 
+User looks on "Pealeht" (home) for a practice user would like to participate. There are the practices by information user provided while making profile (location, sports, level, gender). User clicks on one practice. User clicks on a Button "Osale" (attend). "Osale" button changes into "Loobu" (cancel) Button and user has joined the practice. 
 
 ###**Extensions - possible alternatives of the main success scenario:**
 **User doesn't find suitable practice**  
