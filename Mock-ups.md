@@ -1,1 +1,3 @@
-![Logging in](http://puu.sh/kGNi9/c1dbc657c1.png)
+Logging in:
+
+![](http://puu.sh/kGOI0/23e597aaa2.png)
