@@ -16,7 +16,6 @@ User
 The user opens the app and presses the "Register" button. The user fills the form with needed information:  
 * nimi (name)  
 * sugu (gender)  
-* sünniaeg (date of birth) (optional)  
 * e-mail  
 * parool (password)  
 * parool uuesti (password again)  
