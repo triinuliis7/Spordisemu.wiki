@@ -16,7 +16,7 @@ Since we write our app in Android Studio, we have build.gradle which automatical
 We are going to test our application in Android Studio's emulator or in our phones. After every sprint, we are going to send an apk file to customer so they can see it on [Bluestacks](http://www.bluestacks.com/) emulator.
 
 ## Continuous Integration  
-We are using Greenhouse. 
+We are using GreenhouseCI. 
 
 ## Minutes of meetings with customer 
 **1st meeting**  
