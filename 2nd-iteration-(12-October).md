@@ -18,6 +18,9 @@ We are going to test our application in Android Studio's emulator or in our phon
 ## Continuous Integration  
 We are using GreenhouseCI. 
 
+## Scope  
+We plan to finish all the requirements besides "Nice to have" before the end of this course. We will work on "Nice to have" when everything else is finished. 
+
 ## Minutes of meetings with customer 
 **1st meeting**  
 Our first meeting with client took place 8th of September 6 pm - 7 pm through Skype. We had a small introduction and talked about technical aspects of the application. We also had our first opportunity to ask questions about the application and what were the client's expectations. 
