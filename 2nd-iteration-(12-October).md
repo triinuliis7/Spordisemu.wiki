@@ -16,3 +16,6 @@ Since we write our app in Android Studio, we have build.gradle which automatical
 We are going to test our application in Android Studio's emulator or in our phones. After every sprint, we are going to send an apk file to customer so they can see it on [Bluestacks](http://www.bluestacks.com/) emulator.
 
 ## Minutes of meetings with customer. 
+For the whole iteration we were available to the client through Skype and Facebook. She used the opportunity a lot and asked questions about application and the course. We also send her comments what we were doing every week. 
+Friday, 9th of October at 6 pm we met with client for over an hour in the UT library. We showed our progress and UI mockups. Also we helped to install Bluestacks to client's computer and showed how to use apk files. Together we discussed how to change the design of the app. 
+Next meeting will take place on 30th of October. Before that we will communicate through Facebook and send her apk files to test and approve our application. 
