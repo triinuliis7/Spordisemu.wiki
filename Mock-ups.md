@@ -21,3 +21,23 @@ Homepage:
 Attending a practice:
 
 ![](http://puu.sh/kGPef/0cd25aea54.PNG)
+
+Side menu:
+
+![](http://puu.sh/kGPnb/2a0e905db9.PNG)
+
+Settings:
+
+![](http://puu.sh/kGPtv/0e6e2bf422.PNG)
+
+Editing profile:
+
+![](http://puu.sh/kGPvo/e4c294503e.PNG)
+
+Changing password:
+
+![](http://puu.sh/kGPx6/2a3a221c34.PNG)
+
+Notifications:
+
+![](http://puu.sh/kGPyu/ddfb030969.PNG)
