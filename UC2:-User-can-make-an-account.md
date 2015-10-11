@@ -32,5 +32,5 @@ User doesn't fill in all the compulsory information and presses "Registreeru" (s
 **Password doesn't match**  
 User fills in all the needed information, but mistypes the password in "parool uuesti" (password again) and presses "Registreeru" (sign up). The app shows a warning that passwords don't match and makes the password boxes empty and red. User fills in the passwords again and presses "Registreeru" (sign up) button.
 
-**Facebook**  
+**Facebook** (nice to have)  
 The user presses "Logi sisse Facebookiga" (log in with Facebook) which creates the account using Facebook.
