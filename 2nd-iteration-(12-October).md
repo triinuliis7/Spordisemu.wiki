@@ -7,7 +7,8 @@
 6. Updated [Use Case 1](https://github.com/triinuliis7/Spordisemu/wiki/UC1:-User-can-schedule-a-practice) and [Use Case 2](https://github.com/triinuliis7/Spordisemu/wiki/UC2:-User-can-make-an-account)
 
 ## Application  
-work-in-progress
+Release: https://github.com/triinuliis7/Spordisemu/releases/tag/v0.1  
+Known-bugs: https://github.com/triinuliis7/Spordisemu/issues/67  
 
 ## Build process and deployment  
 Since we write our app in Android Studio, we have build.gradle which automatically builds the application. After every iteration we upload the apk file of the app for our client and mentor to test. The apk file needs to be run on android device or android emulator. 
