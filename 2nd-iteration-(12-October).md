@@ -13,11 +13,15 @@ Known-bugs: https://github.com/triinuliis7/Spordisemu/issues/67
 ## Build process and deployment  
 Since we write our app in Android Studio, we have build.gradle which automatically builds the application. After every iteration we upload the apk file of the app for our client and mentor to test. The apk file needs to be run on android device or android emulator. 
 
+In order to run the app correctly, the device must be connected to internet and location (GPS) must be enabled.
+
 ## Staging environment
 We are going to test our application in Android Studio's emulator or in our phones. After every sprint, we are going to send an apk file to customer so they can see it on [Bluestacks](http://www.bluestacks.com/) emulator.
 
 ## Continuous Integration  
 We are using GreenhouseCI. 
+
+## [Mockups](https://github.com/triinuliis7/Spordisemu/wiki/Mockups)
 
 ## Scope  
 We plan to finish all the requirements besides "Nice to have" before the end of this course. We will work on "Nice to have" when everything else is finished. 
