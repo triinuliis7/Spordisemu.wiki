@@ -41,3 +41,7 @@
 ### Notifications:  
 
 ![](http://puu.sh/kGPyu/ddfb030969.PNG)
+
+### Search: 
+
+![](http://puu.sh/kHc8P/119cc046dd.PNG)
