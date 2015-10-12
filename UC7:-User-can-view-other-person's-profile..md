@@ -1,7 +1,8 @@
 ##**User can view other person's profile**
 
 Functional requirements: User's account 3,4,5,9   
-Issue:   
+Issue: https://github.com/triinuliis7/Spordisemu/issues/24  
+Issue: https://github.com/triinuliis7/Spordisemu/issues/18     
 
 **Precondition:**
 
