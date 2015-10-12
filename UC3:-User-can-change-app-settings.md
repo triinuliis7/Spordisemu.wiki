@@ -1,8 +1,8 @@
 ##**User can change app settings**
 
 Functional requirements:  User's account 7,11, Notifications 1,2,3  
-Issue:  
-  
+Issue:  https://github.com/triinuliis7/Spordisemu/issues/25  
+Mockups: [first](https://github.com/triinuliis7/Spordisemu/wiki/Mock-ups#side-menu), [second](https://github.com/triinuliis7/Spordisemu/wiki/Mock-ups#settings), [third](https://github.com/triinuliis7/Spordisemu/wiki/Mock-ups#editing-profile), [fourth](https://github.com/triinuliis7/Spordisemu/wiki/Mock-ups#changing-password), [fifth](https://github.com/triinuliis7/Spordisemu/wiki/Mock-ups#notifications)  
 **Precondition:**
   
 The person using the app has an account, has successfully signed in, is on any view and wants to change user settings. 
