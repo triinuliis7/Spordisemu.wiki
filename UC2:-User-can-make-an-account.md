@@ -2,6 +2,7 @@
 
 Functional requirements: User's account 1   
 Issue: https://github.com/triinuliis7/Spordisemu/issues/21  
+Mock-up: https://github.com/triinuliis7/Spordisemu/wiki/Mock-ups#signing-up  
 
 **Precondition:**
 
