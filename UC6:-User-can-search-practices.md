@@ -1,7 +1,7 @@
 ##**User can search practices**
 
 Functional requirements: Practices 6,7  
-Issue:   
+Issue: https://github.com/triinuliis7/Spordisemu/issues/33     
 
 **Precondition:**
 
