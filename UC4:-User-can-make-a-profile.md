@@ -1,8 +1,8 @@
 ##**User can make a profile**  
   
 Functional requirements: Users account 7  
-Issue: https://github.com/triinuliis7/Spordisemu/issues/56
-
+Issue: https://github.com/triinuliis7/Spordisemu/issues/56  
+Mock-ups: https://github.com/triinuliis7/Spordisemu/wiki/Mock-ups#creating-a-profile  
 **Precondition:**
 
 The person using the app has just registered and wants to make a profile.  
