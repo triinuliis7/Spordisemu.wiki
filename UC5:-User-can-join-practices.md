@@ -2,7 +2,7 @@
 
 Functional requirements: Practices 1,5  
 Issue: https://github.com/triinuliis7/Spordisemu/issues/30  
-Mock-ups: [first](https://github.com/triinuliis7/Spordisemu/wiki/Mock-ups#homepage), [second](https://github.com/triinuliis7/Spordisemu/wiki/Mock-ups#attending-a-practice)  
+Mock-ups: [first](https://github.com/triinuliis7/Spordisemu/wiki/Mockups#homepage), [second](https://github.com/triinuliis7/Spordisemu/wiki/Mockups#attending-a-practice)  
 
 **Precondition:**
 
