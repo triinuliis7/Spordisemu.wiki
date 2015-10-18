@@ -13,5 +13,9 @@ User
   
 **Main success scenario:**
   
-After practice has ended user checks other participants profiles. User has now possibility to add a rating (5 stars) to other user. There is also possibility to add comment (ex. they were late or rude). After adding rating and/or comment, user clicks "Kinnita"(Confirm) and get's to the other user's profile where the rating has changed and comment appears. 
+After practice has ended user checks other participants profiles. User has now possibility to add a rating (5 stars) to other user. After giving rating there is possibility to add comment (ex. they were late or rude) but user can skip this. After adding rating and/or comment, user clicks "Kinnita"(Confirm) and get's to the other user's profile where the rating has changed and comment appears. 
+
+###**Extensions - possible alternatives of the main success scenario:**  
+**User gets disconnected**  
+Next time user logs in they will get to the main page and have to do everything again. 
 
