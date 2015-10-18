@@ -35,5 +35,3 @@ The user goes to the practice where they went together and looks up the attender
 **User loses connection**  
 When user activates app again, it will show "Pealeht" (home). 
 
-**User wants to leave a rating to the other user**  
-User clicks on "Jäta tagasiside" button. Appears a view with 5 stars and a edit text box. User clicks on one of the stars to leave a raiting. User can also leave a comment (optional). User clicks on "Jäta tagasiside" button again to leave a raiting.
