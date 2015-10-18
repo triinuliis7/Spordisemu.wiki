@@ -1,0 +1,17 @@
+##**User can leave a rating and a comment to other user’s profile.**  
+
+Functional requirements: User's Account 10  
+Issue: https://github.com/triinuliis7/Spordisemu/issues/24 
+
+**Precondition:**
+  
+The person using the app has an account, has successfully signed in, has participated in other user's practice or other user has participated their practice. 
+  
+**Primary actor:**
+
+User  
+  
+**Main success scenario:**
+  
+After practice has ended user checks other participants profiles. User has now possibility to add a rating (5 stars) to other user. There is also possibility to add comment (ex. they were late or rude). After adding rating and/or comment, user clicks "Kinnita"(Confirm) and get's to the other user's profile where the rating has changed and comment appears. 
+
