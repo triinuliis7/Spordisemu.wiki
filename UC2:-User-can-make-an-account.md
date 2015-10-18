@@ -15,10 +15,11 @@ User
 **Main success scenario:**
 
 The user opens the app and presses the "Register" button. The user fills the form with needed information:  
+
+* kasutajanimi (username)
 * eesnimi (firstname)
 * perekonnanimi (lastname)  
 * sugu (gender)  
-* kasutajanimi (username)
 * e-mail  
 * parool (password)  
 * parool uuesti (password again)  
