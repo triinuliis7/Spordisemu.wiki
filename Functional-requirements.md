@@ -21,9 +21,9 @@
 17. When user clicks on sport she/he hasn’t done before, there will be a pop-up where the user has to choose skill level for this sport.  [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC6:-User-can-search-practices)
 
 ### Notifications  
-18. The app reminds user when it’s 1 hour until the practice so he/she wouldn’t forget to go. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC3:-User-can-change-app-settings) 
-19. User will get notification when someone else comments on his/her practice or on the practice she/he is going to or has commented on. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC3:-User-can-change-app-settings) 
-20. User gets notifications if somebody scheduled a practice in the same region and sport as the user. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC3:-User-can-change-app-settings) 
+18. The app reminds user when it’s 1 hour until the practice so he/she wouldn’t forget to go. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC8:-Notifications) 
+19. User will get notification when someone else comments on his/her practice or on the practice she/he is going to or has commented on. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC8:-Notifications) 
+20. User gets notifications if somebody scheduled a practice in the same region and sport as the user. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC8:-Notifications) 
 
 
 ### Nice to have  
