@@ -19,3 +19,5 @@ User checks other user's profiles. User clicks on button "Lisa hinnang" (add rat
 **User gets disconnected**  
 Next time user logs in they will get to the main page and have to do everything again. 
 
+**User doesn't want to give rating but is already in process** 
+User can click "Tühista" (cancel) button next to the "Kinnita"(Confirm) button. User will see other user's profile and the rating/comment is not there. 
