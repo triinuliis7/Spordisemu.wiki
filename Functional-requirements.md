@@ -8,7 +8,7 @@
 6. User can make a profile.  [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC4:-User-can-make-a-profile) 
 7. User can add (and remove) a photo on their profile. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC3:-User-can-change-app-settings) 
 8. User has their rating (stars from 1-5) on their profile. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC7:-User-can-view-other-person's-profile.) 
-9. User can leave a rating (and a comment which is optional) to other user’s profile. 
+9. User can leave a rating (and a comment which is optional) to other user’s profile. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC9:-User-can-leave-feedback-to-other-users-profile.)  
 10. User can change app settings (notifications etc).  [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC3:-User-can-change-app-settings)  
 
 ### Practices
