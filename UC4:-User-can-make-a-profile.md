@@ -19,6 +19,8 @@ User can put his/her address or find it by GPS and then apply the location. This
 
 User chooses the sports from list and their level (algaja (novice), kerge (easy), keskmine (medium), raske (hard), ekspert (expert)) on each sport. User must add at least one sport. When finished, user clicks "Edasi" (next). 
 
+After that user will be at the main page and there will be text telling that we won’t share their information with third-party.
+
 ###**Extensions - possible alternatives of the main success scenario:**
 
 **User wants to skip a step when making a profile**  
