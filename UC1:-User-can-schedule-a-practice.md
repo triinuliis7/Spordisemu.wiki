@@ -13,7 +13,7 @@ User
 
 **Main success scenario:**
 
-The user presses "Lisa uus treening" (add new practice) button and fills out a form with needed information:  
+The user presses the plus rounded button buttom right on the screen and fills out a form with needed information:  
 * sport  
 * level (algaja (novice), kerge (easy), keskmine (medium), raske (hard), ekspert (expert))  
 * kuupäev (date)  
