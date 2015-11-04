@@ -1,7 +1,6 @@
 Welcome to the Spordisemu wiki!   
 Spordisemu is an Android app for finding people to do sports together.   
-Team:   
-Triinu Liis Kelder, Ingrid Kaasik, Julia Kaas, Kelian Kaio
+Team: Triinu Liis Kelder, Ingrid Kaasik, Julia Kaas, Kelian Kaio
 
 # Used technologies   
 
