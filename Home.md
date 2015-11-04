@@ -11,5 +11,5 @@ In order to run the app correctly, the device must be connected to internet and 
 We are going to test our application in Android Studio's emulator or in our phones. After every sprint, we are going to send an apk file to customer so they can see it on [Bluestacks](http://www.bluestacks.com/) emulator.
 
 ## Continuous Integration  
-We are using GreenhouseCI. 
+We are using GreenhouseCI. For automated tests we use Espresso. 
 
