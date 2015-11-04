@@ -36,3 +36,5 @@ User fills in all the needed information, but mistypes the password in "parool u
 
 **Facebook** (nice to have)  
 The user presses "Logi sisse Facebookiga" (log in with Facebook) which creates the account using Facebook.
+
+(written in 1st iteration)
