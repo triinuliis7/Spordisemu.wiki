@@ -17,5 +17,5 @@ We are using GreenhouseCI.
 
 ## Automated tests
 For automated tests we use Espresso. Locally you can run tests if you make a right click on folder src/androidTest/java and click "run 'All Tests'". You have to choose device and then it will run all the tests.    
-Greenhouse has errors with our automated tests. Half way through test it can't do anything. We tried using method scrollTo and made method for first test class to open locked device, also googled a lot but didn't find answer for greenhouse. Since tests run locally it was hard to find the problem. There seemed to be something wrong with element's coordinates. 
+Greenhouse has errors with our automated tests. Half way through test it can't do anything. We tried using method scrollTo and made method for first test class to open locked device, also googled a lot but didn't find answer for greenhouse. Since tests run locally it was hard to find the problem. There seemed to be something wrong with element's coordinates.   
 We are unable to test few things in profile making process. First is adding a picture and second is google maps. With emulator there are no known possibilities to test them so we made tests for buttons only. 
