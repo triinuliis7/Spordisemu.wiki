@@ -1,7 +1,7 @@
 ### User's account  
 1. User can make an account with username and password. - [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC2:-User-can-make-an-account)  
 2. When user logs in to the app for the first time there will be text telling that we won’t share their information with third-party. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC4:-User-can-make-a-profile)
-3. User can search other people.[Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC7:-User-can-view-other-person's-profile.) 
+3. ~~User can search other people.[Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC7:-User-can-view-other-person's-profile.) ~~  
 4. User can view other person's profile. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC7:-User-can-view-other-person's-profile.) 
 4. User can add (and remove) other users as friends. [Detailed](https://github.com/triinuliis7/Spordisemu/wiki/UC7:-User-can-view-other-person's-profile.) 
 5. User can see their friends list and remove friends from there. 
