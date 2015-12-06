@@ -9,3 +9,19 @@
 
 
 ##**Verification of non-functional requirements:**   
+
+No. 3.    
+We made a list of tasks and gave 5 people to try to do them without additional help. We provided only information of who are the users and what's the purpose of this app.    
+Tasks were: 
+* to create a practice
+* join a practice
+* comment on practice
+* find the profile
+* change the password
+* to start searching something
+* log out
+Users could mostly complete the tasks with the first try. For one of the users it was confusing to change the password, they first went to profile and wanted to change password from there. Others didn't have this problem. One user who was not very familiar with how apps work had only trouble with scrolling. We had also a user who doesn't know Estonian very much but still managed to do the tasks. All in all we would say that our application is intuitive.    
+    
+   
+No. 4.    
+
