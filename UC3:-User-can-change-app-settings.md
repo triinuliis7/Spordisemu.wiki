@@ -1,5 +1,7 @@
 ##**User can change app settings**
 
+**From this use case only password changing is done. **
+
 Functional requirements:  User's account 7,11
 Issue:  https://github.com/triinuliis7/Spordisemu/issues/25  
 Mockups: [first](https://github.com/triinuliis7/Spordisemu/wiki/Mock-ups#side-menu), [second](https://github.com/triinuliis7/Spordisemu/wiki/Mockups#settings), [third](https://github.com/triinuliis7/Spordisemu/wiki/Mockups#editing-profile), [fourth](https://github.com/triinuliis7/Spordisemu/wiki/Mockups#changing-password), [fifth](https://github.com/triinuliis7/Spordisemu/wiki/Mockups#notifications)  
