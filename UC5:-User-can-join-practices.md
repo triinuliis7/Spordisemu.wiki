@@ -14,11 +14,11 @@ User
 
 **Main success scenario:**  
 
-User looks on "Pealeht" (home) for a practice user would like to participate. There are the practices by information user provided while making profile (location, sports, level, gender). User clicks on a practice. Opens a single practice view, where user can see who has already joined the practice, when and where this practice is going to take place (on a map) and comments about this practice. User clicks on a Button "Osale" (attend). "Osale" button changes into "Loobu" (cancel) Button and user has joined the practice. 
+User looks on "Pealeht" (home) for a practice user would like to participate. There are the practices with sports, time and location. User clicks on a practice. Opens a single practice view, where user can see when and where this practice is going to take place (on a map) and comments about this practice. User clicks on a Button "Osale" (attend). "Osale" button changes into "Loobu" (cancel) Button and user has joined the practice. 
 
 ###**Extensions - possible alternatives of the main success scenario:**
-**User doesn't find suitable practice**  
-Look Use Case 6. https://github.com/triinuliis7/Spordisemu/wiki/UC6:-User-can-search-practices
+~~**User doesn't find suitable practice**  
+Look Use Case 6. https://github.com/triinuliis7/Spordisemu/wiki/UC6:-User-can-search-practices~~
 
 **User has clicked on practice but doesn't want to join**  
 User clicks back and gets to the "Pealeht" (home) and can look for another practice. 
