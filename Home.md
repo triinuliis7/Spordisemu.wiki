@@ -21,10 +21,10 @@ We are using GreenhouseCI.
 
 ## Automated tests
 For automated tests we use Espresso. Locally you can run tests if you make a right click on folder src/androidTest/java and click "run 'All Tests'". You have to choose device and then it will run all the tests.    
-Greenhouse has errors with our automated tests. Greenhouse randomly takes one test which fails because we have elements which we use more then once and in different classes. Greenhouse reports it as error but we are unable to test unless we use these values which are also used in other classes.    
-From Registration we had to remove a test which shows that everything is correctly filled during the registration because we now control that there is not two matching usernames in database. So after tests are run once it will fail because then the user exists in database and test can't create a new user.    
+Greenhouse might have errors randomly with our automated tests. We have elements which we use more then once and in different classes and Greenhouse does not support that. Greenhouse reports it as error but we are unable to test unless we use these values which are also used in other classes. Most of the time tests pass in Greenhouse too.   
+From Registration we had to remove a test which shows that everything is correctly filled during the registration because we now check if there is already the username in database. So after tests are run once it will fail because then the user exists in database and test can't create a new user.    
 We are unable to test few things in profile making process. First is adding a picture and second is google maps. With emulator there are no known possibilities to test them so we made tests for buttons only.    
-We are also unable everything involved with google maps. For that we use manual testing.   
+We are also unable to test everything involved with google maps. For that we use manual testing on mobile phone.   
 With espresso it's impossible to test navigation drawer. They are not supporting it. We googled some hacks and tried them but they are not working for our app. So we are unable to test password changing (user needs to be logged in for that before it).      
 
 ## Server
