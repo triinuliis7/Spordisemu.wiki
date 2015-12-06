@@ -3,7 +3,7 @@ Peer review can be found here: [Link](https://docs.google.com/document/d/1B1XF4k
    
 **Code review:**    
    
-* We put (activities, fragments, adapters) in different folders and also did the same with layouts. 
+* We put (activities, fragments, adapters) in different folders.
 * We have known of the problem with dimensions and hardcoding the size of app since the beginning but haven't been able to fix it yet. 
 * We changed text size dp to sp. 
 
