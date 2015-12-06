@@ -25,6 +25,7 @@ Greenhouse has errors with our automated tests. Greenhouse randomly takes one te
 From Registration we had to remove a test which shows that everything is correctly filled during the registration because we now control that there is not two matching usernames in database. So after tests are run once it will fail because then the user exists in database and test can't create a new user.    
 We are unable to test few things in profile making process. First is adding a picture and second is google maps. With emulator there are no known possibilities to test them so we made tests for buttons only.    
 We are also unable everything involved with google maps. For that we use manual testing.   
+With espresso it's impossible to test navigation drawer. They are not supporting it. We googled some hacks and tried them but they are not working for our app. So we are unable to test password changing (user needs to be logged in for that before it).      
 
 ## Server
 Repository for server is located here: https://github.com/triinuliis7/spordisemu_server
