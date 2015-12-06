@@ -1,6 +1,6 @@
 ##**User can change app settings**
 
-**From this use case only password changing is done. **
+**From this use case only password changing is done.**
 
 Functional requirements:  User's account 7,11
 Issue:  https://github.com/triinuliis7/Spordisemu/issues/25  
