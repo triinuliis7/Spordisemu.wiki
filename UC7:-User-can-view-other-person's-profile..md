@@ -1,5 +1,7 @@
 ##**User can view other person's profile**
 
+###This use case is for future reference only. 
+
 Functional requirements: User's account 3,4,5,9   
 Issue: https://github.com/triinuliis7/Spordisemu/issues/24  
 Issue: https://github.com/triinuliis7/Spordisemu/issues/18     
