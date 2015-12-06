@@ -8,4 +8,4 @@
 8. Application must have less than 1hr downtime one week
 
 
-##**Verification of non-functional requirements: **   
+##**Verification of non-functional requirements:**   
