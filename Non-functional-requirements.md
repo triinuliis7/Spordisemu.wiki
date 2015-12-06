@@ -10,7 +10,7 @@
 
 ##**Verification of non-functional requirements:**   
 
-No. 3. Interface should be intuitive    
+**No. 3. Interface should be intuitive**    
 We made a list of tasks and gave 5 people to try to do them without additional help. We provided only information of who are the users and what's the purpose of this app.    
 Tasks were: 
 * to create a practice
@@ -24,7 +24,7 @@ Tasks were:
 Users could mostly complete the tasks with the first try. For one of the users it was confusing to change the password, they first went to profile and wanted to change password from there. Others didn't have this problem. One user who was not very familiar with how apps work had only trouble with scrolling. We had also a user who doesn't know Estonian very much but still managed to do the tasks. All in all we would say that our application is intuitive.    
     
    
-No. 4. Interface should be easy to use (user should get from home page to wished page in max 5 clicks)      
+**No. 4. Interface should be easy to use (user should get from home page to wished page in max 5 clicks)**      
 Everywhere you can get from Pealeht (home page) (Not all of the pages have their functionality):       
 home -> create practice -> created practice detailed view   
 home -> click on one of the practices -> practice detailed view (can join/remove, comment)    
