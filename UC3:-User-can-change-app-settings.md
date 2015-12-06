@@ -1,6 +1,6 @@
 ##**User can change app settings**
 
-###**From this use case only password changing and logging out is done.**
+###**From this use case only password changing, profile and logging out is done.**
 
 Functional requirements:  User's account 7,11
 Issue:  https://github.com/triinuliis7/Spordisemu/issues/25  
@@ -17,8 +17,7 @@ User
   
 The user presses icon with three vertical lines on the left upper side. Side view opens. Side menu is built up like this: 
 
-* Pealeht (home)  
-* Otsing (search)  
+* Pealeht (home)   
 * Profiil (profile)  
 * Sõbrad (friends) 
 * Seaded (settings)  
