@@ -25,5 +25,13 @@ Users could mostly complete the tasks with the first try. For one of the users i
     
    
 No. 4. Interface should be easy to use (user should get from home page to wished page in max 5 clicks)      
-
-
+Everywhere you can get from Pealeht (home page) (Not all of the pages have their functionality):       
+home -> create practice -> created practice detailed view   
+home -> click on one of the practices -> practice detailed view (can join/remove, comment)    
+home -> profile   
+home -> my sports    
+home -> settings -> change profile/password/notifications/the terms of use     
+home -> friends    
+home -> log out (get to login page)   
+home -> search glass -> search results    
+As it shows user can get everywhere with less than 5 clicks, we didn't count in the form fillings because it depends on form and how much information is needed (ex creating a practice needs more than 5 clicks since the requirements state that we need more information).     
